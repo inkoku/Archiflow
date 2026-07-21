@@ -17,6 +17,7 @@
 - **撤销/重做**：完整的历史记录支持
 - **对齐辅助**：Snapline 对齐线，精准排版
 - **MiniMap**：全局缩略图，快速导航
+<img width="1920" height="887" alt="rew" src="https://github.com/user-attachments/assets/f311845c-80bb-4792-b3fa-096796395667" />
 
 ### 丰富的图表类型
 - 流程图 (Flowchart)
@@ -26,6 +27,7 @@
 - 状态图 (State Diagram)
 - C4 模型（系统上下文/容器/组件）
 - 架构图 / TOGAF
+
 
 ### 多格式导出
 - **PNG / SVG**：导出为高清图片
